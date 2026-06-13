@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS TECH SUMMIT REGISTRATION</title>
+</head>
+<body>
+
+    <form action="#" method="POST" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend><h2>Attendee Profile</h2></legend>
+            
+            <label for="full_name">Full Name:</label>
+            <input type="text" id="full_name" name="full_name" placeholder="John Doe" required><br><br>
+            
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required><br><br>
+            
+            <label for="password">Create Password (for event app):</label>
+            <input type="password" id="password" name="password" minlength="8" required><br><br>
+        </fieldset>
+     
+        <fieldset> 
+            <legend><h2>Professional Background</h2></legend>
+            
+            <label for="role">Current Role:</label>
+            <select id="role" name="role" required>
+                <option value="">Select your role</option>
+                <option value="developer">Software Engineer</option>
+                <option value="designer">UI/UX Designer</option>
+                <option value="student">Student</option>
+                <option value="manager">Project Manager</option>
+                <option value="other">Other</option>
+            </select><br><br>
+            
+            <label for="github">GitHub Profile Link:</label>
+            <input type="url" id="github" name="github" placeholder="https://github.com/..."><br><br>
+            
+            <label for="resume">Upload Resume/CV (PDF):</label>
+            <input type="file" id="resume" name="resume" accept=".pdf"><br><br>
+        </fieldset>
+        
+        <fieldset>
+            <legend><h2>Event Preferences</h2></legend>
+            
+            <h3>Track Selection</h3>
+            <input type="radio" id="track_ai" name="track" value="AI & ML" required/>
+            <label for="track_ai">Artificial Intelligence & Machine Learning</label><br>
+            
+            <input type="radio" id="track_web3" name="track" value="Web3 & Crypto"/>
+            <label for="track_web3">Web3 & Blockchain</label><br>
+            
+            <input type="radio" id="track_design" name="track" value="UI/UX Design"/>
+            <label for="track_design">UI/UX Product Design</label><br><br>
+
+            <h3>T-Shirt Size</h3>
+            <input type="checkbox" id="size_s" name="tshirt_size" value="S">
+            <label for="size_s">S</label>
+            
+            <input type="checkbox" id="size_mp" name="tshirt_size" value="M">
+            <label for="size_mp">M</label>
+            
+            <input type="checkbox" id="size_l" name="tshirt_size" value="L">
+            <label for="size_l">L</label>
+            
+            <input type="checkbox" id="size_xl" name="tshirt_size" value="XL">
+            <label for="size_xl">XL</label><br><br>
+
+            <label for="skill_level">Experience Level (1 = Novice, 5 = Expert):</label><br>
+            <input type="range" id="skill_level" name="skill_level" min="1" max="5" step="1" value="3"><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend><h2>Confirmation</h2></legend>
+            
+            <label for="diet">Dietary Restrictions (Optional):</label><br>
+            <textarea id="diet" name="dietary_notes" rows="3" cols="50" placeholder="e.g., Vegan, Nut allergies..."></textarea><br><br>
+
+            <input type="checkbox" id="conduct" name="conduct_agreement" required/>
+            <label for="conduct">I agree to the Event Code of Conduct</label><br><br>
+
+            <button type="submit">Register for Summit</button>
+            <button type="reset">Clear Form</button>
+        </fieldset>
+
+    </form>
+</body>
+</html>
