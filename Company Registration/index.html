@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Registration / Service Request Form</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            padding:30px;
+        }
+
+        .container{
+            width:70%;
+            margin:auto;
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+        }
+
+        h1{
+            text-align:center;
+            margin-bottom:20px;
+            color:#003366;
+        }
+
+        fieldset{
+            margin-bottom:20px;
+            padding:20px;
+            border:2px solid #003366;
+            border-radius:8px;
+        }
+
+        legend{
+            font-weight:bold;
+            color:#003366;
+            padding:0 10px;
+        }
+
+        label{
+            display:block;
+            margin-top:12px;
+            font-weight:bold;
+        }
+
+        input,
+        select,
+        textarea{
+            width:100%;
+            padding:10px;
+            margin-top:5px;
+            border:1px solid #999;
+            border-radius:5px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"]{
+            width:auto;
+            margin-right:8px;
+        }
+
+        .inline{
+            margin-top:10px;
+        }
+
+        textarea{
+            resize:vertical;
+        }
+
+        .buttons{
+            text-align:center;
+            margin-top:20px;
+        }
+
+        button{
+            padding:12px 25px;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+            font-size:16px;
+            margin:10px;
+        }
+
+        button[type="submit"]{
+            background:#0066cc;
+            color:white;
+        }
+
+        button[type="reset"]{
+            background:#cc0000;
+            color:white;
+        }
+
+        button:hover{
+            opacity:0.9;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Company Registration / Service Request Form</h1>
+
+<form action="#" method="post">
+
+<!-- Personal Information -->
+
+<fieldset>
+
+<legend>Personal Information</legend>
+
+<label for="fullname">Full Name</label>
+<input
+type="text"
+id="fullname"
+name="fullname"
+placeholder="Enter full name"
+required
+minlength="3"
+maxlength="50"
+pattern="[A-Za-z ]+">
+
+<label for="email">Email Address</label>
+<input
+type="email"
+id="email"
+name="email"
+placeholder="example@email.com"
+required>
+
+<label for="phone">Phone Number</label>
+<input
+type="tel"
+id="phone"
+name="phone"
+placeholder="0712345678"
+required
+pattern="[0-9]{10}"
+maxlength="10">
+
+</fieldset>
+
+<!-- Company Information -->
+
+<fieldset>
+
+<legend>Company Information</legend>
+
+<label for="company">Company Name</label>
+<input
+type="text"
+id="company"
+name="company"
+required
+minlength="2"
+maxlength="50">
+
+<label for="website">Company Website</label>
+<input
+type="url"
+id="website"
+name="website"
+placeholder="https://example.com"
+required>
+
+<label for="size">Company Size</label>
+<select id="size" name="size" required>
+<option value="">--Select Company Size--</option>
+<option>1 - 10 Employees</option>
+<option>11 - 50 Employees</option>
+<option>51 - 100 Employees</option>
+<option>101 - 500 Employees</option>
+<option>500+ Employees</option>
+</select>
+
+<label for="industry">Industry</label>
+<input
+type="text"
+id="industry"
+name="industry"
+required
+maxlength="40">
+
+</fieldset>
+
+<!-- Service Request -->
+
+<fieldset>
+
+<legend>Service Request</legend>
+
+<label>Service Type</label>
+
+<div class="inline">
+<input type="radio" id="web" name="service" value="Website" required>
+<label for="web" style="display:inline;">Website Development</label>
+</div>
+
+<div class="inline">
+<input type="radio" id="hosting" name="service" value="Hosting">
+<label for="hosting" style="display:inline;">Web Hosting</label>
+</div>
+
+<div class="inline">
+<input type="radio" id="consulting" name="service" value="Consulting">
+<label for="consulting" style="display:inline;">IT Consulting</label>
+</div>
+
+<br>
+
+<label>Preferred Contact Method</label>
+
+<div class="inline">
+<input type="checkbox" id="emailcontact" name="contact" value="Email">
+<label for="emailcontact" style="display:inline;">Email</label>
+</div>
+
+<div class="inline">
+<input type="checkbox" id="phonecontact" name="contact" value="Phone">
+<label for="phonecontact" style="display:inline;">Phone</label>
+</div>
+
+<div class="inline">
+<input type="checkbox" id="smscontact" name="contact" value="SMS">
+<label for="smscontact" style="display:inline;">SMS</label>
+</div>
+
+<label for="date">Appointment Date</label>
+<input
+type="date"
+id="date"
+name="date"
+required
+min="2026-01-01"
+max="2027-12-31">
+
+<label for="time">Appointment Time</label>
+<input
+type="time"
+id="time"
+name="time"
+required>
+
+<label for="budget">Budget Range (KES)</label>
+<input
+type="number"
+id="budget"
+name="budget"
+required
+min="5000"
+max="1000000">
+
+</fieldset>
+
+<!-- Message -->
+
+<fieldset>
+
+<legend>Message and Agreement</legend>
+
+<label for="message">Additional Information</label>
+
+<textarea
+id="message"
+name="message"
+rows="5"
+minlength="20"
+maxlength="500"
+placeholder="Write your message here..."
+required></textarea>
+
+<div class="inline">
+<input
+type="checkbox"
+id="terms"
+name="terms"
+required>
+
+<label for="terms" style="display:inline;">
+I agree to the Terms and Conditions.
+</label>
+</div>
+
+</fieldset>
+
+<div class="buttons">
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>
